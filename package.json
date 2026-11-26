@@ -11,7 +11,7 @@
     "@tanstack/query-sync-storage-persister": "^5.95.2",
     "@tanstack/react-query": "^5.71.10",
     "@tanstack/react-query-persist-client": "^5.95.2",
-    "axios": "^1.18.0",
+    "axios": "^1.21.1",
     "@cloudinary/react": "^1.14.4",
     "@cloudinary/url-gen": "^1.22.0",
     "crypto-js": "^4.2.0",
