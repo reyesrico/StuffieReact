@@ -12,7 +12,7 @@ import './FeedRow.scss';
 import { existImage, userImageUrl } from '../../lib/cloudinary';
 
 /** Returns "Just now", "3d ago", etc. */
-function relativeTime(dateString: string | undefined, t: (key: string, opts?: any) => string): string {
+function relativeTime(dateString: string | undefined, t: ReturnType<typeof useTranslation>['t']): string {
   if (!dateString) return '';
   const ageDays = Math.floor((Date.now() - new Date(dateString).getTime()) / (1000 * 60 * 60 * 24));
   if (ageDays < 1) return t('feedRow.justNow');
